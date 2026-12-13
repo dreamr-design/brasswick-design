@@ -1,0 +1,109 @@
+{
+  "id": "coffee-roaster",
+  "name": "Brasswick",
+  "business": "Brasswick Roasting Co.",
+  "description": "Brasswick Roasting Co., a fictional eleven-person specialty coffee roaster in an old brass foundry on the Tacoma tideflats. Its shop sells four coffees by the bag (Kiambu AA, Hambela Wamena, Finca La Loma and the Foundry Blend) and two subscription boxes (the Pair and the Bench), every one roasted on Monday on a 1962 drum named Mabel and shipped on Tuesday, whole bean or ground to order. Every bag is drawn by hand with its own label.",
+  "niche": "A specialty coffee roaster: four coffees by the bag, two subscription boxes and a wholesale bench for cafés",
+  "keyword": "coffee roaster",
+  "category": "food-drink",
+  "tags": [
+    "coffee",
+    "shop",
+    "roastery",
+    "subscription",
+    "wholesale",
+    "kraft",
+    "packaging",
+    "data-viz"
+  ],
+  "pages": [
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "Brasswick Roasting Co. | Specialty coffee roasted in Tacoma",
+      "description": "A small specialty coffee roaster in Tacoma, Washington. Four direct-trade coffees and two subscription boxes, roasted every Monday and shipped on Tuesday."
+    },
+    {
+      "slug": "shop",
+      "path": "/shop/",
+      "title": "Shop coffee and subscriptions | Brasswick Roasting Co.",
+      "description": "Four coffees from light to medium roast, $18 to $22 a bag, and two subscription boxes from $16 a bag, shipped free. Whole bean or ground to order in Tacoma."
+    },
+    {
+      "slug": "product",
+      "path": "/product/",
+      "title": "Kiambu AA, light roast Kenyan coffee | Brasswick Roasting Co.",
+      "description": "Kiambu AA: a washed Kenyan from 1,750 meters with blackcurrant, hibiscus and demerara. 340 g, roasted light on Monday, whole bean or ground to order."
+    },
+    {
+      "slug": "cart",
+      "path": "/cart/",
+      "title": "Your bag | Brasswick Roasting Co.",
+      "description": "What is going on Tuesday's truck: your coffees, the grind for each one, your subscription box and the total. Change anything until Sunday night."
+    },
+    {
+      "slug": "about",
+      "path": "/about/",
+      "title": "About the roastery | Brasswick Roasting Co., Tacoma",
+      "description": "How two friends, a one-kilo roaster and a 1962 drum named Mabel became Brasswick: our story, the crew, how we buy, and twelve years of roasting in Tacoma."
+    },
+    {
+      "slug": "contact",
+      "path": "/contact/",
+      "title": "Contact | Brasswick Roasting Co., Tacoma coffee roaster",
+      "description": "Write to Brasswick about an order, a subscription box, a wholesale tasting for your café or a gift, or find the Saturday tasting bar at 1620 Foundry Row."
+    },
+    {
+      "slug": "blog",
+      "path": "/blog/",
+      "title": "The Roast Log Journal | Brasswick Roasting Co. blog",
+      "description": "Notes from the roastery: what we pay farms, how to read a roast curve, when to open a bag, how to brew it, Mabel the 1962 drum roaster, and Tuesday packing."
+    },
+    {
+      "slug": "blog-post",
+      "path": null,
+      "title": "A journal entry | Brasswick Roasting Co.",
+      "description": "One entry from the Brasswick journal, written at the Tacoma roastery between batches: what we paid, how we roasted it, and what we learned along the way."
+    }
+  ],
+  "palette": {
+    "accent": "#b0233f",
+    "tokens": {
+      "filter": "#f7f2e8",
+      "paper": "#fffcf6",
+      "kraft": "#dcc59e",
+      "kraft-2": "#c9ad80",
+      "kraft-3": "#b8986a",
+      "line": "#e2d5bf",
+      "roast": "#22170f",
+      "roast-2": "#33241a",
+      "line-dark": "#4a372a",
+      "ink-2": "#5a4636",
+      "on-dark": "#f6efe4",
+      "steam": "#b8a898",
+      "cherry": "#b0233f",
+      "cherry-deep": "#8c1a31",
+      "cherry-glow": "#ff9bb0",
+      "crema": "#eaa94d",
+      "sky": "#a8d3ea",
+      "sun": "#f3c53f",
+      "mint": "#a6dbb5",
+      "lilac": "#cbb6ef",
+      "coral": "#f5a488",
+      "bean": "#a86a38"
+    }
+  },
+  "fonts": [
+    "Martian Mono",
+    "Outfit",
+    "Syne"
+  ],
+  "features": {
+    "credit": true,
+    "chatsy": true,
+    "slapform": true
+  },
+  "license": "free",
+  "status": "approved",
+  "version": "1.0.0"
+}
