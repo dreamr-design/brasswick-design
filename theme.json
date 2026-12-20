@@ -1,5 +1,5 @@
 {
-  "id": "coffee-roaster",
+  "id": "brasswick",
   "name": "Brasswick",
   "business": "Brasswick Roasting Co.",
   "description": "Brasswick Roasting Co., a fictional eleven-person specialty coffee roaster in an old brass foundry on the Tacoma tideflats. Its shop sells four coffees by the bag (Kiambu AA, Hambela Wamena, Finca La Loma and the Foundry Blend) and two subscription boxes (the Pair and the Bench), every one roasted on Monday on a 1962 drum named Mabel and shipped on Tuesday, whole bean or ground to order. Every bag is drawn by hand with its own label.",
@@ -105,5 +105,5 @@
   },
   "license": "free",
   "status": "approved",
-  "version": "1.0.0"
+  "version": "0.1.0"
 }
